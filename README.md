@@ -1,0 +1,2 @@
+# EOC
+scratch and MIT
